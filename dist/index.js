@@ -1,0 +1,23 @@
+import httpResponse from './httpResponse.js';
+import httpError from './httpError.js';
+class ServerUtils {
+    config;
+    logger;
+    configure(logger, config) {
+        this.logger = logger;
+        this.config = config;
+    }
+    httpResponse() {
+        if (!this.logger || !this.config)
+            throw new Error('Please configure utils');
+        return httpResponse(this.logger, this.config);
+    }
+    httpError() {
+        if (!this.logger || !this.config)
+            throw new Error('Please configure utils');
+        return httpError(this.logger, this.config);
+    }
+}
+export const serverUtilities = new ServerUtils();
+export { EApplicationEnvironment } from './types.js';
+//# sourceMappingURL=index.js.map

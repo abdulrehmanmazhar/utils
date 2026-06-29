@@ -1,0 +1,1 @@
+{"version":3,"file":"responseMessage.js","sourceRoot":"","sources":["../src/responseMessage.ts"],"names":[],"mappings":"AAAA,MAAM,CAAC,MAAM,eAAe,GAAG;IAC3B,OAAO,EAAE,mCAAmC;IAC5C,oBAAoB,EAAE,8CAA8C;IACpE,SAAS,EAAE,CAAC,MAAc,EAAE,EAAE,CAAC,GAAG,MAAM,YAAY;CACvD,CAAA"}
